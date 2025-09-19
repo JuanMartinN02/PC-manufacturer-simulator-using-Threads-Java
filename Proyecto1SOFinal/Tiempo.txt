@@ -1,0 +1,3 @@
+Segundos por día=1
+Deadline Day=5
+Dias Simulación=40

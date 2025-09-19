@@ -1,0 +1,11 @@
+Utilidad MSI=727300.0
+Costo Operativo MSI=737700.0
+Ganancias Brutas MSI=1465000.0
+Multas PM MSI=1500
+CPU MSI=7
+Placas MSI=8
+RAM MSI=38
+Fuentes MSI=31
+GPU MSI=5
+PCN MSI=2
+PCGPU MSI=0
